@@ -19,7 +19,7 @@ app.use('/api/items', itemsRoutes);
 app.use(errorHandler);
 
 const PORT = process.env.PORT || 5000;
-const MONGO = process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/shoppinglist';
+const MONGO = process.env.MONGO_URI || 'mongodb+srv://zhetpisbaevaes_db_user:r4nd0mPassw0rd2026@cluster0.mfywcpo.mongodb.net/shoppinglist?retryWrites=true&w=majority';
 
 mongoose
   .connect(MONGO)
