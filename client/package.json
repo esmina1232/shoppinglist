@@ -7,8 +7,12 @@
     "react-dom": "^18.2.0",
     "react-router-dom": "^6.12.1"
   },
+  "devDependencies": {
+    "vite": "^5.1.0"
+  },
   "scripts": {
-    "start": "webpack serve --config webpack.config.js --mode development",
-    "build": "webpack --mode production"
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
   }
 }

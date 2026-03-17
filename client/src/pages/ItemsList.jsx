@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { api } from '../api';
-import ItemForm from './ItemForm';
+import ItemForm from './ItemForm.jsx';
 
 export default function ItemsList(){
   const [items,setItems]=useState([]);
